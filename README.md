@@ -15,7 +15,7 @@
 
 ## Agent 工具包与平台资源
 
-[工具包总表](toolkits/README.md)收录 Coco 官网应用市场的应用包和 WorkBuddy 技能。总表记录资源的 ID、平台、版本和获取入口，同一能力在不同平台的版本分别维护。后续发布的 WorkBuddy 专家和千问办公资源也在这里登记。
+[工具包总表](toolkits/README.md)收录 Coco 官网应用市场的应用包、WorkBuddy 技能和专家，记录资源的 ID、平台、版本和获取入口。同一能力在不同平台的版本分别维护。
 
 [Coco 应用市场](https://www.cooco.me/marketplace.html) · [工具包使用指南](https://www.cooco.me/toolkits/)
 

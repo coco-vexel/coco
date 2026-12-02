@@ -8,6 +8,7 @@
 | --- | --- |
 | Coco Agent 应用包 | [`coco-agent/apps/`](coco-agent/apps/README.md) |
 | WorkBuddy 技能 | [`workbuddy/skills/`](workbuddy/skills/README.md) |
+| WorkBuddy 专家 | [`workbuddy/experts/`](workbuddy/experts/README.md) |
 
 原始包放进对应目录的 `<资源 ID>/<版本>/`，保留文件名和扩展名。版本取自包内清单，每次发新版时新建版本目录，并在同一个 Pull Request 更新总表中的版本和归档链接。
 
@@ -36,6 +37,12 @@
 | Coco 描红字帖 | `coco-copybook-local` | `coco.chinese-copybook` | [0.2.1](workbuddy/skills/coco-copybook-local/0.2.1/coco-copybook-local-0.2.1.zip) | 待核实 |
 | Coco 超大字打印 | `coco-large-print-local` | `coco.word.large-print` | [0.2.1](workbuddy/skills/coco-large-print-local/0.2.1/coco-large-print-local-0.2.1.zip) | 待核实 |
 
+## WorkBuddy 专家
+
+| 专家 | 包内 ID | 专家包归档 | 市场入口 |
+| --- | --- | --- | --- |
+| [Coco 文档专家](workbuddy/experts/coco-document-expert/README.md) | `coco-document-expert` | [0.4.1](workbuddy/experts/coco-document-expert/0.4.1/coco-document-expert-0.4.1.zip) | WorkBuddy 桌面端 → 专家市场 → 搜索「Coco 文档专家」 |
+
 ## 新资源登记
 
-WorkBuddy 专家归入 `workbuddy/experts/`，千问办公资源归入 `qwen-office/<资源类型>/`。有首个资源时建立对应目录，并在总表记录平台资源 ID、版本或发布日期、官方获取入口和对应的 Coco 应用包 ID（如有）。
+千问办公资源归入 `qwen-office/<资源类型>/`。有首个资源时建立对应目录，并在总表记录平台资源 ID、版本或发布日期、官方获取入口和对应的 Coco 应用包 ID（如有）。
