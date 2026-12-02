@@ -1,0 +1,19 @@
+{
+  "name": "coco-document-expert",
+  "version": "0.4.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@coco-vexel/coco-office": "1.0.16",
+    "jszip": "3.10.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

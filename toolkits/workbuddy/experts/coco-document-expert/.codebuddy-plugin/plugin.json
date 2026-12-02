@@ -1,0 +1,43 @@
+{
+  "name": "coco-document-expert",
+  "version": "0.4.1",
+  "description": "Understand Word, Excel and PowerPoint attachments, make targeted edits, and return an editable copy.",
+  "author": { "name": "Coco Office", "email": "halveeg@gmail.com" },
+  "homepage": "https://www.cooco.me/",
+  "expertType": "agent",
+  "agentName": "coco-document-expert",
+  "agents": ["./agents/coco-document-expert.md"],
+  "skills": ["./skills/coco-document-codeplan"],
+  "displayName": { "zh": "Coco 文档专家", "en": "Coco Document Expert" },
+  "profession": { "zh": "Coco 文档专家", "en": "Coco Document Expert" },
+  "displayDescription": {
+    "zh": "读懂文档、表格和演示文稿附件，回答你关心的问题，按要求修改指定内容，并返回可编辑副本。",
+    "en": "Read Word, Excel, and PowerPoint attachments, answer questions, and return editable copies with targeted changes."
+  },
+  "avatar": "avatars/coco.png",
+  "categoryId": "09-OperationsHR",
+  "defaultInitPrompt": {
+    "zh": "请读一下这份 Word，概括主要内容，再按我的要求修改指定段落。",
+    "en": "Summarize this Word document, then edit the paragraph I specify."
+  },
+  "plugin": "coco-document-expert",
+  "tags": [
+    { "zh": "Word", "en": "Word" },
+    { "zh": "Excel", "en": "Excel" },
+    { "zh": "PPT", "en": "PowerPoint" }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "请读一下这份 Word，概括主要内容，再按我的要求修改指定段落。",
+      "en": "Summarize this Word document, then edit the paragraph I specify."
+    },
+    {
+      "zh": "把表中逾期未付的发票行标成浅红色，保留公式并另存。",
+      "en": "Highlight overdue unpaid invoices in light red, preserve the formulas, and save a copy."
+    },
+    {
+      "zh": "请找出提到交付日期的幻灯片，把我指定的日期换成新日期。",
+      "en": "Find slides mentioning the delivery date and update the date I specify."
+    }
+  ]
+}
